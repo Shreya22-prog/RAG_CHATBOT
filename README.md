@@ -1,6 +1,6 @@
-# DocuSphere: RAG-based Conversational AI Platform
+RAG-based Conversational AI Platform
 
-DocuSphere is a premium Retrieval-Augmented Generation (RAG) platform designed to let you chat with uploaded PDF documents. Built with **Streamlit**, **LangChain**, **FAISS**, and the **Google Gemini API**, DocuSphere implements semantic document chunking, low-latency dense vector search, and context-aware natural language generation.
+Retrieval-Augmented Generation (RAG) platform designed to let you chat with uploaded PDF documents. Built with **Streamlit**, **LangChain**, **FAISS**, and the **Google Gemini API**, DocuSphere implements semantic document chunking, low-latency dense vector search, and context-aware natural language generation.
 
 ## 🚀 Key Features
 
